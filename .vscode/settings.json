@@ -1,0 +1,23 @@
+{
+  "workbench.colorCustomizations": {
+    "activityBar.activeBackground": "#57c7fa",
+    "activityBar.background": "#57c7fa",
+    "activityBar.foreground": "#15202b",
+    "activityBar.inactiveForeground": "#15202b99",
+    "activityBarBadge.background": "#d90697",
+    "activityBarBadge.foreground": "#e7e7e7",
+    "sash.hoverBorder": "#57c7fa",
+    "statusBar.background": "#25b6f9",
+    "statusBar.foreground": "#15202b",
+    "statusBarItem.hoverBackground": "#069ee5",
+    "statusBarItem.remoteBackground": "#25b6f9",
+    "statusBarItem.remoteForeground": "#15202b",
+    "commandCenter.border": "#15202b99",
+    "titleBar.activeBackground": "#25b6f9",
+    "titleBar.activeForeground": "#15202b",
+    "titleBar.inactiveBackground": "#25b6f999",
+    "titleBar.inactiveForeground": "#15202b99"
+  },
+  "peacock.color": "#25b6f9",
+  "dart.flutterSdkPath": ".fvm/versions/3.35.2"
+}
